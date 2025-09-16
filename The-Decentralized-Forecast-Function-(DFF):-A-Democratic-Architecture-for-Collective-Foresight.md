@@ -35,68 +35,21 @@ Data & Model Nodes: Independent LLMs and sensor feeds.
 Aggregation Engine (DFF): Computes weighted consensus forecasts.
 Governance Chain: Smart contracts encode voting, staking, and auditability.
 User Interface: Open APIs and dashboards for individuals, researchers, and governments.
-Mathematically:
-P
-(
-x
-,
-t
-+
-T
-)
-=
-D
-F
-F
-(
-{
-p
-i
-(
-x
-,
-t
-+
-T
-)
-}
-,
-{
-w
-i
-}
-)
-P(x,t+T)=DFF({p 
-i
-​	
- (x,t+T)},{w 
-i
-​	
- })
-where 
-p
-i
-p 
-i
-​	
-  is each node’s forecast and 
-w
-i
-w 
-i
-​	
-  is its consensus weight, updated dynamically via trust scores and democratic voting.
+
 6. Security & Resilience
 Byzantine Fault Tolerance: Handles malicious nodes.
 Zero-Knowledge Proofs: Verify prediction authenticity without exposing proprietary data.
 Sharding & Redundancy: Ensures no single outage cripples the network.
+
 7. Ethical & Social Impact
 Human Agency: Individuals query collective foresight without surrendering personal data.
 Global Participation: Supports local language models, ensuring cultural diversity.
 Transparency: All code and consensus rules remain open source.
+
 8. Roadmap
 Pilot (Year 1): Launch small federation of open-source LLMs with civic datasets.
 Scale (Years 2–3): Add economic incentives and global nodes.
 Full DAO (Year 5): Transition to self-governed, fully decentralized predictive commons.
+
 9. Conclusion
 The DFF transforms the singularity from a centralized superintelligence into a democratic, pluralistic commons. By weaving together diverse LLMs and human governance, it creates a future where foresight is a public utility, not a private monopoly.
